@@ -31,7 +31,7 @@ This tool uses .NET's `TcpClient` and `NetworkStream` classes to establish direc
 1. Clone the repository:
    ```bash
    git clone https://github.com
-   cd Networking101
+   cd http-load-tester-csharp
    ```
 2. Run the application:
    ```bash
